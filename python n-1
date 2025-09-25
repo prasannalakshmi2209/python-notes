@@ -1,0 +1,99 @@
+#write a program to print reverse of the given number
+'''
+input:
+12345
+output:
+54321
+
+n=int(input())
+sum=0
+while n!=0:
+    r=n%10#seperating the last digit  
+    n=n//10#stores the remaining digits  
+    sum=sum*10+r#sum of all digits of the given number 
+print(sum)
+'''
+#write a program to print given number is palindrome or not
+'''
+input:
+1234
+output:
+not a palindrome
+input:
+12121
+output:
+palindrome
+
+n=int(input())
+temp=n
+sum=0
+while n!=0:
+    r=n%10#seperating the last digit  
+    n=n//10#stores the remaining digits  
+    sum=sum*10+r
+if sum==temp:
+    print('palindrome')
+else:
+   print('not a palindrome')
+'''
+#write a program to print given number is armstrong number or not
+'''
+input:
+123
+output:
+not an armstrong number
+input:
+153
+output:
+armstrong number
+
+n=int(input())#153
+temp=n
+sum=0
+while n!=0:
+    r=n%10
+    n=n//10
+    sum=sum+r*r*r
+if sum==temp:
+    print('Armstrong number')
+else:
+    print('Not a Armstrong number')
+'''
+
+#write a program to print 1 to 10 numbers
+'''
+#1 2 3 -----------------10
+#s                      #e        
+for i in range(1,10,1):#(1,10+1,1)for 10 values
+    print(i)
+'''
+#write a program to print 1 to n numbers
+'''
+n=int(input())#10
+for i in range(1,n+1):
+    print(i)
+'''
+#write a program to print 1 to n even number   
+#2 4 6 8 ---------n
+#s                #e
+'''
+n=int(input())
+for i in range(2,n+1,2):
+    print(i,end=' ')
+'''
+#write a program to print 1 to n even number and sum
+'''
+n=int(input())
+sum=0
+for i in range(2,n+1,2):
+    sum=sum+i
+print(sum)
+'''
+
+
+
+
+
+
+
+    
